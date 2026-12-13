@@ -38,3 +38,13 @@
 | `script.md` | 読み上げの原稿 |
 
 動画の音声は Amazon Polly（Takumi）で作成しています。
+
+## AI活用事例
+
+### E2Eテストエージェントを活用したマニュアル作成の自動化
+
+機能追加に合わせて、テスト仕様と画面キャプチャから顧客向けマニュアルの下書きを作る事例です。架空のファイル共有アプリを例に、複数の画面に共通する執筆基準をどう決めたかを紹介します。
+
+[本編PDF（全14枚）](examples/e2e-manual/slides.pdf) ・ [用語と出典（PDF）](examples/e2e-manual/reference.pdf) ・ [HTMLスライド](examples/e2e-manual/slides.html) ・ [資料一式（ZIP）](examples/e2e-manual/e2e-manual.zip)
+
+ZIPを展開して `slides.html` をブラウザーで開くと、矢印キーでページを移動できます。7・8枚目では「テスト仕様を見る」を押すと、マニュアルの原稿とテスト仕様を見比べられます。

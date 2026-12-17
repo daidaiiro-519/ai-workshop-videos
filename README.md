@@ -56,12 +56,12 @@ E2EテストのGherkinで確かめている振る舞いを、顧客マニュア�
 
 #### 配布用（ノートなし）
 
-[本編PDF（全14枚）](examples/e2e-manual/slides.pdf) ・ [用語と出典（PDF）](examples/e2e-manual/reference.pdf) ・ [HTMLスライド](examples/e2e-manual/slides.html) ・ [資料一式（ZIP）](examples/e2e-manual/e2e-manual.zip)
+[本編PDF（全15枚）](examples/e2e-manual/slides.pdf) ・ [用語と出典（PDF）](examples/e2e-manual/reference.pdf) ・ [HTMLスライド](examples/e2e-manual/slides.html) ・ [資料一式（ZIP）](examples/e2e-manual/e2e-manual.zip)
 
-ZIPを展開して `slides.html` をブラウザーで開くと、矢印キーでページを移動できます。7・8枚目では「Gherkinを見る」を押すと、マニュアルの原稿と、もとにしたマニュアル用のGherkinを見比べられます。
+ZIPを展開して `slides.html` をブラウザーで開くと、矢印キーでページを移動できます。8・9枚目では「Gherkinを見る」を押すと、マニュアルの原稿と、もとにしたマニュアル用のGherkinを見比べられます。
 
 #### 発表者用（ノート付き）
 
-[発表原稿（全14枚分）](examples/e2e-manual/presenter/notes.txt) ・ [ノート付きHTML](examples/e2e-manual/presenter/slides-with-notes.html) ・ [発表者用一式（ZIP）](examples/e2e-manual/presenter/presenter.zip)
+[発表原稿（全15枚分）](examples/e2e-manual/presenter/notes.txt) ・ [ノート付きHTML](examples/e2e-manual/presenter/slides-with-notes.html) ・ [発表者用一式（ZIP）](examples/e2e-manual/presenter/presenter.zip)
 
 ZIPを展開し、`slides-with-notes.html` をブラウザーで開きます。Nキーまたは「詳しく」で、表示中のスライドの原稿を確認できます。画面共有中は原稿も映るので、手元で読む場合は別の端末で `notes.txt` を開いてください。

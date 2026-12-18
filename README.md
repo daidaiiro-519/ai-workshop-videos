@@ -52,16 +52,16 @@
 
 ### E2Eテストの振る舞いを、顧客マニュアルに再利用する
 
-E2EテストのGherkinで確かめている振る舞いを、顧客マニュアルに再利用する事例です。仕組みそのものではなく、テストとは違う「顧客が操作を終えられるか」という観点を原則にしてAIに求めたこと、つまり具体と抽象の往復を伝えます。AIに「画面を探索して、マニュアルを最新化してください」と一言頼むと、承認を経てアプリからダウンロードできるところまで進む体験を先に見せ、そこに至るまでを「テストの振る舞い→マニュアルの原則→マニュアル用のGherkin→スキルとエージェント→揺らぎを抑える」の5つのステップで追います。例には説明用の架空のファイル共有アプリを使います。正本（SSOT）はテストのGherkinとソースコードです。
+E2EテストのGherkinで確かめている振る舞いを、顧客マニュアルに再利用する事例です。伝えたいのは仕組みそのものではなく、AIで仕組みを作るときに大事な考え方、つまり要望をそのままAIに作らせず、一度「何のためか」に上がってから具体に戻る、具体と抽象の行き来です。顧客の2つの要望と、AIに「画面を探索して、マニュアルを最新化してください」と一言頼むだけの体験、完成イメージを先に見せ、そこに至るまでを「テストの振る舞い→マニュアルの原則→マニュアル用のGherkin→スキルとエージェント→揺らぎを抑える」の5つのステップで追います。例には説明用の架空のファイル共有アプリを使います。正本（SSOT）はテストのGherkinとソースコードです。
 
 #### 配布用（ノートなし）
 
-[本編PDF（全17枚）](examples/e2e-manual/slides.pdf) ・ [用語と出典（PDF）](examples/e2e-manual/reference.pdf) ・ [HTMLスライド](examples/e2e-manual/slides.html) ・ [資料一式（ZIP）](examples/e2e-manual/e2e-manual.zip)
+[本編PDF（全14枚）](examples/e2e-manual/slides.pdf) ・ [用語と出典（PDF）](examples/e2e-manual/reference.pdf) ・ [HTMLスライド](examples/e2e-manual/slides.html) ・ [資料一式（ZIP）](examples/e2e-manual/e2e-manual.zip)
 
-ZIPを展開して `slides.html` をブラウザーで開くと、矢印キーでページを移動できます。9・10枚目では「Gherkinを見る」を押すと、マニュアルの原稿と、もとにしたマニュアル用のGherkinを見比べられます。
+ZIPを展開して `slides.html` をブラウザーで開くと、矢印キーでページを移動できます。
 
 #### 発表者用（ノート付き）
 
-[発表原稿（全17枚分）](examples/e2e-manual/presenter/notes.txt) ・ [ノート付きHTML](examples/e2e-manual/presenter/slides-with-notes.html) ・ [発表者用一式（ZIP）](examples/e2e-manual/presenter/presenter.zip)
+[発表原稿（全14枚分）](examples/e2e-manual/presenter/notes.txt) ・ [ノート付きHTML](examples/e2e-manual/presenter/slides-with-notes.html) ・ [発表者用一式（ZIP）](examples/e2e-manual/presenter/presenter.zip)
 
 ZIPを展開し、`slides-with-notes.html` をブラウザーで開きます。Nキーまたは「詳しく」で、表示中のスライドの原稿を確認できます。画面共有中は原稿も映るので、手元で読む場合は別の端末で `notes.txt` を開いてください。

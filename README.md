@@ -62,6 +62,6 @@ ZIPを展開して `slides.html` をブラウザーで開くと、矢印キー�
 
 #### 発表者用（ノート付き）
 
-[発表原稿（全15枚分）](examples/e2e-manual/presenter/notes.txt) ・ [ノート付きHTML](examples/e2e-manual/presenter/slides-with-notes.html) ・ [発表者用一式（ZIP）](examples/e2e-manual/presenter/presenter.zip)
+[発表原稿（約15分・時間配分と想定質問つき）](examples/e2e-manual/presenter/script.md) ・ [スライドごとのノート](examples/e2e-manual/presenter/notes.txt) ・ [ノート付きHTML](examples/e2e-manual/presenter/slides-with-notes.html) ・ [発表者用一式（ZIP）](examples/e2e-manual/presenter/presenter.zip)
 
 ZIPを展開し、`slides-with-notes.html` をブラウザーで開きます。Nキーまたは「詳しく」で、表示中のスライドの原稿を確認できます。画面共有中は原稿も映るので、手元で読む場合は別の端末で `notes.txt` を開いてください。

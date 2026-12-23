@@ -8,15 +8,15 @@
 
 | 番号 | 教材 | 長さ | Zip |
 |---|---|---|---|
-| B01 | オリエンテーション | 11分 | [AIWS-B01_入門編_オリエンテーション.zip](入門編/AIWS-B01_入門編_オリエンテーション.zip) |
+| B01 | オリエンテーション | 12分 | [AIWS-B01_入門編_オリエンテーション.zip](入門編/AIWS-B01_入門編_オリエンテーション.zip) |
 | B02 | はじめに | 9分 | [AIWS-B02_入門編_はじめに.zip](入門編/AIWS-B02_入門編_はじめに.zip) |
-| G01 | 業務でのAI活用例 | 10分 | [AIWS-G01_入門編_業務でのAI活用例.zip](入門編/AIWS-G01_入門編_業務でのAI活用例.zip) |
+| G01 | 業務でのAI活用例 | 11分 | [AIWS-G01_入門編_業務でのAI活用例.zip](入門編/AIWS-G01_入門編_業務でのAI活用例.zip) |
 | B03 | 教材1 目的と要件の明確化 | 13分 | [AIWS-B03_入門編_教材1_目的と要件の明確化.zip](入門編/AIWS-B03_入門編_教材1_目的と要件の明確化.zip) |
 | B04 | 教材2 前編 業務ルールのモデリング | 9分 | [AIWS-B04_入門編_教材2前編_業務ルールのモデリング.zip](入門編/AIWS-B04_入門編_教材2前編_業務ルールのモデリング.zip) |
 | B05 | 教材2 後編 業務ルールのモデリング | 15分 | [AIWS-B05_入門編_教材2後編_業務ルールのモデリング.zip](入門編/AIWS-B05_入門編_教材2後編_業務ルールのモデリング.zip) |
 | B06 | 教材3 前編 AI活用の実践と改善 | 9分 | [AIWS-B06_入門編_教材3前編_AI活用の実践と改善.zip](入門編/AIWS-B06_入門編_教材3前編_AI活用の実践と改善.zip) |
 | B07 | 教材3 後編 AI活用の実践と改善 | 11分 | [AIWS-B07_入門編_教材3後編_AI活用の実践と改善.zip](入門編/AIWS-B07_入門編_教材3後編_AI活用の実践と改善.zip) |
-| G02 | 実践の進め方 | 12分 | [AIWS-G02_入門編_実践の進め方.zip](入門編/AIWS-G02_入門編_実践の進め方.zip) |
+| G02 | 実践の進め方 | 13分 | [AIWS-G02_入門編_実践の進め方.zip](入門編/AIWS-G02_入門編_実践の進め方.zip) |
 
 ## 応用編（開発に関わる人が選んで見る教材）
 
@@ -65,6 +65,6 @@ ZIPを展開して `slides.html` をブラウザーで開くと、矢印キー�
 
 #### 発表者用（ノート付き）
 
-[発表原稿（約15分・時間配分と想定質問つき）](examples/e2e-manual/presenter/script.md) ・ [スライドごとのノート](examples/e2e-manual/presenter/notes.txt) ・ [ノート付きHTML](examples/e2e-manual/presenter/slides-with-notes.html) ・ [発表者用一式（ZIP）](examples/e2e-manual/presenter/presenter.zip) ・ [動画つきスライド（ZIP、約48MB）](examples/e2e-manual/e2e-manual-videos.zip) ・ [動画を埋め込んだスライド（ZIP、約50MB）](examples/e2e-manual/e2e-manual-embedded.zip)
+[発表原稿（約15分・時間配分と想定質問つき）](examples/e2e-manual/presenter/script.md) ・ [スライドごとのノート](examples/e2e-manual/presenter/notes.txt) ・ [ノート付きHTML](examples/e2e-manual/presenter/slides-with-notes.html) ・ [発表者用一式（ZIP）](examples/e2e-manual/presenter/presenter.zip) ・ [動画つきスライド（ZIP、約47MB）](examples/e2e-manual/e2e-manual-videos.zip) ・ [動画を埋め込んだスライド（ZIP、約43MB）](examples/e2e-manual/e2e-manual-embedded.zip)
 
 ZIPを展開し、`slides-with-notes.html` をブラウザーで開きます。Nキーまたは「詳しく」で、表示中のスライドの原稿を確認できます。画面共有中は原稿も映るので、手元で読む場合は別の端末で `notes.txt` を開いてください。
